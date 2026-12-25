@@ -3,7 +3,7 @@ bs4
 configparser
 datetime
 django
-docxtpl
+docform>=1.1.0
 flask
 lxml
 matplotlib
